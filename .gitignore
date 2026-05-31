@@ -1,0 +1,380 @@
+# ============================================
+# ENVIRONMENT & CONFIGURATION FILES
+# ============================================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
+*.env
+.envrc
+.python-version
+.venv/
+venv/
+ENV/
+env/
+
+# ============================================
+# DEPENDENCIES
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.bun-*
+
+# ============================================
+# DATABASE FILES
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+database.sql
+pgdata/
+*.sql.gz
+*.dump
+
+# ============================================
+# UPLOADS & USER FILES
+# ============================================
+uploads/
+uploads/*
+!uploads/.gitkeep
+temp/
+tmp/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.heic
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# ============================================
+# SECURITY & CERTIFICATES
+# ============================================
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.cer
+*.der
+*.p7b
+*.p7c
+*.p7r
+*.p7s
+*.p8
+*.p10
+secrets/
+certificates/
+certs/
+keys/
+private/
+*.secret
+*.secrets
+
+# ============================================
+# LOGS & TEMPORARY FILES
+# ============================================
+*.log
+*.log.*
+logs/
+!logs/.gitkeep
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.pid
+*.seed
+*.pid.lock
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+*~
+.DS_Store
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================
+# TESTING & COVERAGE
+# ============================================
+coverage/
+.nyc_output/
+.nyc_output/
+coverage.json
+*.lcov
+*.lcov.info
+test-results/
+tests/e2e/videos/
+tests/e2e/screenshots/
+jest.config.js
+__tests__/coverage/
+.vscode/launch.json
+
+# ============================================
+# BUILD OUTPUTS
+# ============================================
+dist/
+build/
+out/
+*.tsbuildinfo
+.next/
+.nuxt/
+.output/
+.swc/
+.storybook-out/
+
+# ============================================
+# IDE & EDITOR FILES
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+.vs/
+.zed/
+.helix/
+*.code-workspace
+
+# ============================================
+# OS GENERATED FILES
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.dll
+*.exe
+*.so
+*.dylib
+
+# ============================================
+# DEBUG & MONITORING
+# ============================================
+*.pid
+*.seed
+*.pid.lock
+debug.log
+debug/
+.quokka/
+.node_repl_history
+.nyc_output/
+heapdump-*.heapsnapshot
+profile-*.json
+
+# ============================================
+# BACKUP FILES
+# ============================================
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.BAK
+*.OLD
+*.ORIG
+backups/
+backup/
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.rar
+
+# ============================================
+# CONTAINER & DEPLOYMENT
+# ============================================
+*.container
+*.image
+docker-compose.override.yml
+docker-compose.*.yml
+Dockerfile.*
+.dockerignore
+
+# ============================================
+# API & SECURITY KEYS
+# ============================================
+*.api-key
+*.apikey
+*.token
+*.jwt
+*.secret
+*.credentials
+.credentials/
+.keys/
+key.txt
+password.txt
+secrets.txt
+api-keys.txt
+*.key.json
+*-credentials.json
+
+# ============================================
+# APPLICATION SPECIFIC
+# ============================================
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node specific
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.eslintcache
+.stylelintcache
+
+# TypeScript
+*.tsbuildinfo
+*.tsbuildinfo.*
+typescript/**
+
+# React / Vue / Angular
+*.chunk.js
+*.chunk.css
+*.hot-update.js
+*.hot-update.json
+service-worker.js
+sw.js
+
+# ============================================
+# SOCIAL & ANALYTICS
+# ============================================
+.analytics/
+.ga/
+.hotjar/
+.google/
+
+# ============================================
+# MISCELLANEOUS
+# ============================================
+*.ps1
+*.bat
+*.cmd
+*.sh~
+*.bash_history
+*.zsh_history
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+*.fdb
+*.gdb
+*.nsf
+*.ntf
+*.nsf
+*.oracle
+*.db2
+
+# Session files
+session-store/
+sessions/
+.cache/
+
+# Generated files
+*.generated.*
+*-generated.*
+*.snap
+*.lock
+
+# ============================================
+# RUNTIME DATA
+# ============================================
+pids
+*.pid
+*.seed
+*.pid.lock
+runtime/
+.direnv/
+.terraform/
+
+# ============================================
+# MAIL & COMMUNICATION
+# ============================================
+*.eml
+*.msg
+*.oft
+*.pst
+*.ost
+*.mbox
+
+# ============================================
+# DATA FILES (Prevent data leakage)
+# ============================================
+*.csv
+*.xlsx
+*.xls
+*.ods
+*.jsonl
+*.ndjson
+data/
+!data/.gitkeep
+datasets/
+!datasets/.gitkeep
+
+# ============================================
+# PASSWORD & CREDENTIAL FILES (Extra Security)
+# ============================================
+*.password
+*.passwd
+*.pwd
+*.cred
+*.creds
+*.identity
+*.id_rsa
+*.id_ed25519
+*.ssh/
+*.gpg
+*.pgp
+
+# ============================================
+# MISCELLANEOUS (Catch any remaining sensitive files)
+# ============================================
+*.code
+*.class
+*.jar
+*.war
+*.ear
+*.mar
+*.jmod
+*.hprof
+*.indy
+*.jcmd
+*.jfr*.traineddata 
+".env*" 
+"*.env" 

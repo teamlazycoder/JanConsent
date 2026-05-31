@@ -1,0 +1,23 @@
+{
+  "name": "jan-consent",
+  "version": "1.0.0",
+  "description": "AI-powered loan document analyzer for Indian borrowers",
+  "private": true,
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "migrate": "node database/migrate.js",
+    "seed": "cd server && node ../database/seeders/seed_lenders.js",
+    "build:client": "cd client && npm run build",
+    "docker:up": "docker compose -f docker/docker-compose.yml up -d",
+    "docker:down": "docker compose -f docker/docker-compose.yml down",
+    "docker:logs": "docker compose -f docker/docker-compose.yml logs -f",
+    "docker:migrate": "docker compose -f docker/docker-compose.yml exec backend node /app/../database/migrate.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "pg": "^8.21.0",
+    "winston": "^3.19.0"
+  }
+}
