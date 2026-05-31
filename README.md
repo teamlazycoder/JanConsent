@@ -79,5 +79,11 @@ See [API_REFERENCE.md](docs/API_REFERENCE.md).
 
 MIT — built for the public good.
 Butilt By - Team LazyCoder's 
+Kartik Gurve(Lead)
+Atharva Deotare
+Akshay Kamble
+Darshan Bijewar
+Prajwal Fupare
+
 
 > ⚠️ Jan Consent is an informational tool. Always consult a qualified legal professional before signing any loan agreement.
